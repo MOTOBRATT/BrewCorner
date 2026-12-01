@@ -88,3 +88,11 @@ img{image-rendering:auto}
   .onboarding-page .onboarding-copy h1{font-size:clamp(40px,3.6vw,60px)}
   .onboarding-page .onboarding-copy a{max-width:320px;width:100%}
 }
+
+
+/* Mobile navigation: normalize the visual size of the favourite and notification icons */
+.mobile-navigation > button[aria-label="Favourites"] svg,
+.mobile-navigation > button[aria-label="Notifications"] svg {
+  width: 28px;
+  height: 28px;
+}
