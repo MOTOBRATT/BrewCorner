@@ -90,9 +90,9 @@ img{image-rendering:auto}
 }
 
 
-/* Mobile navigation: normalize the visual size of the favourite and notification icons */
-.mobile-navigation > button[aria-label="Favourites"] svg,
-.mobile-navigation > button[aria-label="Notifications"] svg {
-  width: 32px;
-  height: 32px;
+/* Mobile navigation: give all four icons the same visual size */
+.mobile-navigation svg {
+  width: 32px !important;
+  height: 32px !important;
+  flex: 0 0 32px;
 }
